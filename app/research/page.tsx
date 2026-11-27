@@ -19,15 +19,6 @@ const SELF = "Sameeksha S. Sankpal";
 const publications = [
   {
     title:
-      "The Generator or the Audit: Evaluation Design in Membership Inference on Synthetic Tabular Data",
-    authors: [SELF, "Anushree Prabhu"],
-    status: "Under review",
-    venue: "5th IEEE Conference on Secure and Trustworthy Machine Learning",
-    year: "2027",
-    related: "/research/quantum-gans",
-  },
-  {
-    title:
       "Does Quantum Attention Help Forecast Stock Volatility? A Matched Quantum-Classical Study",
     authors: [
       SELF,
@@ -37,7 +28,7 @@ const publications = [
       "Mannat Doultani",
       "Shardul Gore",
     ],
-    status: "Under review",
+    status: "Accepted",
     venue:
       "International Conference on Intelligent Networks and Data-driven Intelligent Applications",
     year: "2026",
@@ -47,7 +38,7 @@ const publications = [
     title:
       "Beyond Naturalness: Diagnosing the Synthetic-to-Real Gap in Spoken Language Understanding",
     authors: [SELF, "Chandresh K. Maurya", "Rahul K. Dubey"],
-    status: "Under review",
+    status: "Accepted",
     venue: "Transactions on Machine Learning Research",
     year: "2026",
     related: "/research/spoken-language-understanding",
@@ -56,7 +47,7 @@ const publications = [
     title:
       "What Actually Improves Low-Resource ASR: Lessons from Thirty-Seven LoRA Adaptations Across Eight Border Languages",
     authors: ["Vishal Sharma", "Chandresh K. Maurya", SELF],
-    status: "Under review",
+    status: "Accepted",
     venue: "22nd International Conference on Natural Language Processing",
     year: "2026",
   },

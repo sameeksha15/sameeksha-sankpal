@@ -3,7 +3,7 @@ import { byNewest, type WorkItem } from "./work";
 const entries: WorkItem[] = [
   {
     slug: "quantum-gans",
-    kicker: "HONOURS THESIS · UNDER REVIEW",
+    kicker: "HONOURS THESIS · ONGOING",
     title: "The generator or the audit?",
     venue: "VESIT",
     dates: "2025–26",
@@ -102,7 +102,7 @@ const entries: WorkItem[] = [
   },
   {
     slug: "quantformer",
-    kicker: "CAPSTONE · VESIT × C-DAC · UNDER REVIEW",
+    kicker: "CAPSTONE · VESIT × C-DAC · ACCEPTED",
     title: "QuantFormer: does quantum attention help?",
     venue: "VESIT, in collaboration with C-DAC",
     dates: "2025–26",
